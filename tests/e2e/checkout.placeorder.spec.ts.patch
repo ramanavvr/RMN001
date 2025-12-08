@@ -1,0 +1,15 @@
+*** Begin Patch
+*** Update File: c:\Ramana_backup\playwrightAGents\tests\e2e\checkout.placeorder.spec.ts
+@@
+-  if (PLACE_ORDER) {
+-    // WARNING: attempt to place order ONLY if sandbox credentials and guardrails exist in your environment
+-    // This test doesn't implement real payment submission; placing an order on production is dangerous.
+-    test.info().comment('PLACE_ORDER is enabled, but this suite intentionally does not submit payments.');
+-  }
++  if (PLACE_ORDER) {
++    // WARNING: attempt to place order ONLY if sandbox credentials and guardrails exist in your environment
++    // This test doesn't implement real payment submission; placing an order on production is dangerous.
++    // Log a warning instead of using a non-existent test.info().comment API.
++    console.warn('PLACE_ORDER is enabled, but this suite intentionally does not submit payments.');
++  }
+*** End Patch
